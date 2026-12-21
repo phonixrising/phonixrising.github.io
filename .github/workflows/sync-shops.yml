@@ -34,7 +34,7 @@ jobs:
       - name: Prepare public website files
         run: |
           mkdir -p _site
-          cp index.html hero.png shops.json staff-manager.html _site/
+          cp index.html hero.png phoenix-logo.jpeg shops.json staff-manager.html _site/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
