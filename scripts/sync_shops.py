@@ -32,6 +32,5 @@ if __name__ == '__main__':
     a = p.parse_args()
     shops = read_shops(a.workbook)
     result = {'syncedAt': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'shops': shops}
-    a.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '
-', encoding='utf-8')
+    a.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     print(f'{len(shops)} shops, {sum(x["verified"] for x in shops)} verified')
