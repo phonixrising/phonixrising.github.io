@@ -67,25 +67,25 @@ function parseEventCSV(csv){
   for(let i=0;i<csv.length;i++){const c=csv[i];if(c==='"'){if(quoted&&csv[i+1]==='"'){cell+='"';i++}else quoted=!quoted}else if(!quoted&&c===','){row.push(cell);cell=''}else if(!quoted&&(c==='\n'||c==='\r')){if(c==='\r'&&csv[i+1]==='\n')i++;row.push(cell);rows.push(row);row=[];cell=''}else cell+=c}
   if(quoted)throw Error('Incomplete CSV');if(row.length||cell){row.push(cell);rows.push(row)}return rows;
 }
-const londonClock=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-function londonTime(date,time){
+const easternClock=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function easternTime(date,time){
   let d=date.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/),y,m,day;
-  if(d){[,y,m,day]=d.map(Number)}else{d=date.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);if(!d)return null;[,day,m,y]=d.map(Number)}
+  if(d){[,y,m,day]=d.map(Number)}else{d=date.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);if(!d)return null;[,m,day,y]=d.map(Number)}
   const t=time.match(/^(\d{1,2}):(\d{2})(?::\d{2})?\s*(AM|PM)?$/i);if(!t)return null;let h=+t[1],min=+t[2];if(t[3]){if(h<1||h>12)return null;h=h%12+(t[3].toUpperCase()==='PM'?12:0)}
   if(h>23||min>59||m<1||m>12||day<1||day>31)return null;
   const wall=Date.UTC(y,m-1,day,h,min);const check=new Date(wall);if(check.getUTCDate()!==day||check.getUTCMonth()!==m-1)return null;
-  // London is UTC or UTC+1. Match the requested wall-clock fields; use the first occurrence if clocks repeat.
-  for(const stamp of [wall-3600000,wall]){const p=Object.fromEntries(londonClock.formatToParts(new Date(stamp)).map(x=>[x.type,x.value]));if(+p.year===y&&+p.month===m&&+p.day===day&&+p.hour===h&&+p.minute===min)return new Date(stamp)}
+  // Eastern is UTC-4 or UTC-5. Use the first occurrence if clocks repeat; nonexistent times are rejected.
+  for(const stamp of [wall+4*3600000,wall+5*3600000]){const p=Object.fromEntries(easternClock.formatToParts(new Date(stamp)).map(x=>[x.type,x.value]));if(+p.year===y&&+p.month===m&&+p.day===day&&+p.hour===h&&+p.minute===min)return new Date(stamp)}
   return null;
 }
 function eventRows(csv){
-  const rows=parseEventCSV(csv.replace(/^\uFEFF/,''));const headers=['Event name','Start date','Start time (UK)','Status','Description','Image URL'];
-  const headerRow=rows.findIndex(r=>headers.every(h=>r.includes(h)));if(headerRow<0)throw Error('Event feed headers missing');
-  const indices=headers.map(h=>rows[headerRow].indexOf(h));
-  return rows.slice(headerRow+1).map(r=>indices.map(i=>(r[i]||'').trim())).filter(r=>r[0]&&['scheduled','live','cancelled','completed'].includes(r[3].toLowerCase())).map(([name,date,time,status,description,image])=>({name,date,time,status,description,image,instant:londonTime(date,time)})).sort((a,b)=>{const archived=s=>['completed','cancelled'].includes(s.toLowerCase());return Number(archived(a.status))-Number(archived(b.status))||(a.instant?.getTime()??Infinity)-(b.instant?.getTime()??Infinity)});
+  const rows=parseEventCSV(csv.replace(/^\uFEFF/,''));const headers=['Event name','Start date','Start time (ET)','Status','Description','Image URL'];
+  const headerRow=rows.findIndex(r=>headers.every(h=>r.includes(h)||(h==='Start time (ET)'&&r.includes('Start time (UK)'))));if(headerRow<0)throw Error('Event feed headers missing');
+  const indices=headers.map(h=>rows[headerRow].includes(h)?rows[headerRow].indexOf(h):rows[headerRow].indexOf('Start time (UK)'));
+  return rows.slice(headerRow+1).map(r=>indices.map(i=>(r[i]||'').trim())).filter(r=>r[0]&&['scheduled','live','cancelled','completed'].includes(r[3].toLowerCase())).map(([name,date,time,status,description,image])=>({name,date,time,status,description,image,instant:easternTime(date,time)})).sort((a,b)=>{const archived=s=>['completed','cancelled'].includes(s.toLowerCase());return Number(archived(a.status))-Number(archived(b.status))||(a.instant?.getTime()??Infinity)-(b.instant?.getTime()??Infinity)});
 }
 function eventCard(e){
-  let when=e.instant?new Intl.DateTimeFormat(undefined,{weekday:'short',year:'numeric',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(e.instant):e.date&&!e.time?e.date+' (UK date; time TBA)':'Date or time to be confirmed';
+  let when=e.instant?new Intl.DateTimeFormat(undefined,{weekday:'short',year:'numeric',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(e.instant):e.date&&!e.time?e.date+' (Eastern date; time TBA)':'Date or time to be confirmed';
   let pic='';try{const u=new URL(e.image);if(u.protocol==='https:')pic='<img class="event-photo" src="'+esc(u.href)+'" alt="" loading="lazy" referrerpolicy="no-referrer">'}catch{}
   return '<article class="event">'+pic+'<div class="tag">'+esc(e.status)+'</div><h3>'+esc(e.name)+'</h3><div class="event-time">'+(e.instant?'<time datetime="'+e.instant.toISOString()+'">'+esc(when)+'</time>':esc(when))+'</div>'+(e.description?'<p>'+esc(e.description)+'</p>':'')+'</article>';
 }
