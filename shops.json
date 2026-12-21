@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T11:47:08+00:00",
+  "syncedAt": "2026-12-21T16:34:23Z",
   "shops": [
     {
       "name": "Admin Shop",
@@ -7,6 +7,14 @@
       "status": "Open",
       "coords": "27, 68, -59",
       "products": "Various specialty items",
+      "verified": false
+    },
+    {
+      "name": "Amethyst Shop",
+      "owner": "JustRyan",
+      "status": "Open",
+      "coords": "-147, 67, -279",
+      "products": "Amethyst blocks, shards, buds",
       "verified": false
     },
     {
@@ -146,11 +154,11 @@
       "verified": true
     },
     {
-      "name": "Grave Goods Co.",
-      "owner": "GrimmHobbit",
+      "name": "Good Reef",
+      "owner": "ActualJC",
       "status": "Open",
-      "coords": "51, 67, -103",
-      "products": "Bone blocks, bonemeal, rotten flesh",
+      "coords": "-16, 65, -158",
+      "products": "Coral, tropical fish, sea plants",
       "verified": false
     },
     {
@@ -178,14 +186,6 @@
       "verified": false
     },
     {
-      "name": "Infernal Timber",
-      "owner": "The Jack of all trades",
-      "status": "Open",
-      "coords": "-20, 63, -148",
-      "products": "Wood logs",
-      "verified": false
-    },
-    {
       "name": "Jess's Glass Shop",
       "owner": "Princess Jess",
       "status": "Open",
@@ -202,7 +202,7 @@
       "verified": false
     },
     {
-      "name": "Knight's Rocket Shop Too! (In Sky City)",
+      "name": "Knight's Rocket Shop Too! (in Sky City)",
       "owner": "KNIGHT2077",
       "status": "Open",
       "coords": "2820, 229, -2991",
@@ -218,19 +218,19 @@
       "verified": true
     },
     {
+      "name": "Llama Mart Grocery Store",
+      "owner": "LlamaMama817",
+      "status": "Open",
+      "coords": "-14, 68, -194",
+      "products": "Food, meat, ingredients, hay bales",
+      "verified": false
+    },
+    {
       "name": "Marble Manor",
       "owner": "Triliq",
       "status": "Open",
       "coords": "-10, 69, -300",
       "products": "Marble, quartz",
-      "verified": false
-    },
-    {
-      "name": "McDonald's",
-      "owner": "Pixie",
-      "status": "Open",
-      "coords": "-16, 65, -85",
-      "products": "Food items",
       "verified": false
     },
     {
@@ -370,6 +370,14 @@
       "verified": false
     },
     {
+      "name": "Shear Delight Wool Shop",
+      "owner": "Smile_more/Alex",
+      "status": "Open",
+      "coords": "-153, 68, -243",
+      "products": "Wool",
+      "verified": false
+    },
+    {
       "name": "Silky Smooth Ore Shop",
       "owner": "Grimm6996",
       "status": "Open",
@@ -432,14 +440,6 @@
       "coords": "-198, 69, -229",
       "products": "Poison, Harming, Infestation, Swiftness, Fire Resistance, Invisible, Night Vision, Water Breathing, Healing, Regeneration, Weakness, Strength, Wind Charge, & Slow Falling potions.",
       "verified": true
-    },
-    {
-      "name": "Woolie Wonka",
-      "owner": "Death_Trooper",
-      "status": "Open",
-      "coords": "-148, 68, -243",
-      "products": "Wool",
-      "verified": false
     }
   ]
 }
