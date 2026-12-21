@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T16:34:23Z",
+  "syncedAt": "2026-12-21T17:34:24Z",
   "shops": [
     {
       "name": "Admin Shop",
@@ -167,14 +167,6 @@
       "status": "Open",
       "coords": "-54, 68, -233",
       "products": "Dyes",
-      "verified": false
-    },
-    {
-      "name": "Heavenly Moss",
-      "owner": "barbiebitch420",
-      "status": "Open",
-      "coords": "-2, 66, -45",
-      "products": "Moss Blocks, Pale Moss, Moss Carpet, Flowering Azaleas, Azalea Leaves, Azalea Saplings, Bonemeal, Wheat",
       "verified": false
     },
     {
