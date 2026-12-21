@@ -1,1 +1,445 @@
-[]
+{
+  "syncedAt": "2026-12-21T11:47:08+00:00",
+  "shops": [
+    {
+      "name": "Admin Shop",
+      "owner": "Admins",
+      "status": "Open",
+      "coords": "27, 68, -59",
+      "products": "Various specialty items",
+      "verified": false
+    },
+    {
+      "name": "Ancient Nightmare Temple, The",
+      "owner": "HairlessSheet24",
+      "status": "Open",
+      "coords": "15, 66, 35",
+      "products": "Skulk block/vein, Shriekers, Sensors, Soul Lanterns, Recovery Compass, Warden Heads, and more",
+      "verified": false
+    },
+    {
+      "name": "Beaconator, The",
+      "owner": "AustrianElite",
+      "status": "Open",
+      "coords": "-95, 68, -271",
+      "products": "Beacons, Wither Skeleton heads",
+      "verified": false
+    },
+    {
+      "name": "Blackwater Trading Co.",
+      "owner": "countryboy0226",
+      "status": "Open",
+      "coords": "-39, 62, -15",
+      "products": "Diamond armor and tools, iron armor sets, tipped arrows and archery related",
+      "verified": false
+    },
+    {
+      "name": "Blastin'Off Rockets",
+      "owner": "queenohearts551",
+      "status": "Open",
+      "coords": "-86, 69, -263",
+      "products": "Rockets, Gunpowder",
+      "verified": false
+    },
+    {
+      "name": "Block & Barrel",
+      "owner": "UkZzGhOsT",
+      "status": "Open",
+      "coords": "-161, 67, -336",
+      "products": "Shulkers, Shulker shells, Chests, Copper chests, Barrels, Bundles, Hoppers, Dispensers, Droppers & Copper golems.",
+      "verified": true
+    },
+    {
+      "name": "Bottled Wings Shop, The",
+      "owner": "killerwill",
+      "status": "Open",
+      "coords": "-32, 68, -222",
+      "products": "Firefly related",
+      "verified": false
+    },
+    {
+      "name": "Brickie's Sulfur Shop",
+      "owner": "LilBrickie",
+      "status": "Open",
+      "coords": "82, 52, -158",
+      "products": "Sulfur related",
+      "verified": false
+    },
+    {
+      "name": "Chrom Shop",
+      "owner": "Chrom",
+      "status": "Open",
+      "coords": "-30, 64, -48",
+      "products": "Elytra, shulker shells, ender chests, end blocks by order",
+      "verified": false
+    },
+    {
+      "name": "Copper Head",
+      "owner": "WhiteWolf",
+      "status": "Open",
+      "coords": "89, 64, 27",
+      "products": "Copper related",
+      "verified": false
+    },
+    {
+      "name": "Crest & Canvas",
+      "owner": "Mr. and Mrs. Happy",
+      "status": "Open",
+      "coords": "3, 68, -222",
+      "products": "Banners",
+      "verified": false
+    },
+    {
+      "name": "DeClutter",
+      "owner": "SassofCass",
+      "status": "Open",
+      "coords": "-30, 69, -284",
+      "products": "Clutter removal, storage organization services",
+      "verified": false
+    },
+    {
+      "name": "Eagle's Concrete Shop",
+      "owner": "Screamin Eagle",
+      "status": "Open",
+      "coords": "-173, 70, -248",
+      "products": "(ALL) Concrete & (ALL) Concrete powder blocks.",
+      "verified": true
+    },
+    {
+      "name": "Enchanted Books",
+      "owner": "ZestyMouse",
+      "status": "Open",
+      "coords": "4, 68, -147",
+      "products": "Enchanted books",
+      "verified": false
+    },
+    {
+      "name": "Flower Shop",
+      "owner": "FlowerMeadow",
+      "status": "Open",
+      "coords": "-113, 67, -243",
+      "products": "Flowers, plants",
+      "verified": false
+    },
+    {
+      "name": "Fortress Wagon, The",
+      "owner": "Casssimo",
+      "status": "Open",
+      "coords": "-7, 65, 41",
+      "products": "Blaze Rods, Blaze Powder, Netherwart, Ghast Tears, Dried Happy Ghast, Various Mob Heads",
+      "verified": false
+    },
+    {
+      "name": "Gold Digger, The",
+      "owner": "WeeHannah",
+      "status": "Open",
+      "coords": "69, 67, -23",
+      "products": "Ender pearls, obsidian, crying obsidian, blackstone, nether quartz, soul sand, nether bricks, happy ghasts, fire charge, soul speed books, string, leather",
+      "verified": false
+    },
+    {
+      "name": "Golden Chronicles, The",
+      "owner": "RealAndy3217",
+      "status": "Open",
+      "coords": "-143, 67, -281",
+      "products": "Gold ingot, Golden carrot & Golden apples.",
+      "verified": true
+    },
+    {
+      "name": "Grave Goods Co.",
+      "owner": "GrimmHobbit",
+      "status": "Open",
+      "coords": "51, 67, -103",
+      "products": "Bone blocks, bonemeal, rotten flesh",
+      "verified": false
+    },
+    {
+      "name": "Happy Tree Paint Shop",
+      "owner": "onebluepearl",
+      "status": "Open",
+      "coords": "-54, 68, -233",
+      "products": "Dyes",
+      "verified": false
+    },
+    {
+      "name": "Heavenly Moss",
+      "owner": "barbiebitch420",
+      "status": "Open",
+      "coords": "-2, 66, -45",
+      "products": "Moss Blocks, Pale Moss, Moss Carpet, Flowering Azaleas, Azalea Leaves, Azalea Saplings, Bonemeal, Wheat",
+      "verified": false
+    },
+    {
+      "name": "Horn Hub",
+      "owner": "Rasputin",
+      "status": "Open",
+      "coords": "-21, 64, 20",
+      "products": "Goat horns, goat heads, slimeballs",
+      "verified": false
+    },
+    {
+      "name": "Infernal Timber",
+      "owner": "The Jack of all trades",
+      "status": "Open",
+      "coords": "-20, 63, -148",
+      "products": "Wood logs",
+      "verified": false
+    },
+    {
+      "name": "Jess's Glass Shop",
+      "owner": "Princess Jess",
+      "status": "Open",
+      "coords": "3, 69, -285",
+      "products": "Glass",
+      "verified": false
+    },
+    {
+      "name": "Knight's Rocket Shop",
+      "owner": "KNIGHT2077",
+      "status": "Open",
+      "coords": "-41, 69, -300",
+      "products": "Rockets, Elytras",
+      "verified": false
+    },
+    {
+      "name": "Knight's Rocket Shop Too! (In Sky City)",
+      "owner": "KNIGHT2077",
+      "status": "Open",
+      "coords": "2820, 229, -2991",
+      "products": "Rockets",
+      "verified": true
+    },
+    {
+      "name": "Light Em Up",
+      "owner": "ZellaBites",
+      "status": "Open",
+      "coords": "-168, 68, -279",
+      "products": "Verdant, Pearlescent and Ochre froglights. Tadpole eggs, Magma cream & Magma blocks.",
+      "verified": true
+    },
+    {
+      "name": "Marble Manor",
+      "owner": "Triliq",
+      "status": "Open",
+      "coords": "-10, 69, -300",
+      "products": "Marble, quartz",
+      "verified": false
+    },
+    {
+      "name": "McDonald's",
+      "owner": "Pixie",
+      "status": "Open",
+      "coords": "-16, 65, -85",
+      "products": "Food items",
+      "verified": false
+    },
+    {
+      "name": "Meatball Mesa",
+      "owner": "Jen",
+      "status": "Open",
+      "coords": "-19, 64, -125",
+      "products": "Terracotta",
+      "verified": false
+    },
+    {
+      "name": "Mending Tales",
+      "owner": "Namansi",
+      "status": "Open",
+      "coords": "-71, 69, -307",
+      "products": "Enchanted books",
+      "verified": false
+    },
+    {
+      "name": "Nuka Cola Trims",
+      "owner": "Dabby Wabby",
+      "status": "Open",
+      "coords": "-161, 63, -227",
+      "products": "Armor trims",
+      "verified": false
+    },
+    {
+      "name": "Papa Totem's Life Insurance",
+      "owner": "Carvington, Bid",
+      "status": "Open",
+      "coords": "-123, 67, -273",
+      "products": "Totems of Undying",
+      "verified": false
+    },
+    {
+      "name": "Phoenix Forge",
+      "owner": "Bid, Carvington",
+      "status": "Open",
+      "coords": "-115, 67, -304",
+      "products": "Full enchanted gear (armor, tools, weapons), Netherite ingots",
+      "verified": false
+    },
+    {
+      "name": "PixelPages Publishing Cafe",
+      "owner": "Laynyfit",
+      "status": "Open",
+      "coords": "-91, 69, -243",
+      "products": "Authored books",
+      "verified": false
+    },
+    {
+      "name": "Pretty In Concrete!",
+      "owner": "Syd_777",
+      "status": "Open",
+      "coords": "72, 69, -64",
+      "products": "Concrete",
+      "verified": false
+    },
+    {
+      "name": "Questionable Liquids",
+      "owner": "CharChar",
+      "status": "Open",
+      "coords": "-56, 63, -76",
+      "products": "Potions",
+      "verified": false
+    },
+    {
+      "name": "QUIVERING PLEASURE's Inc.",
+      "owner": "xDemonxBunnyx",
+      "status": "Open",
+      "coords": "34, 66, -104",
+      "products": "Tipped arrows, Crossbows",
+      "verified": false
+    },
+    {
+      "name": "Reflections Gift Shop (in Nickelodeon)",
+      "owner": "Carvington, Bid",
+      "status": "Open",
+      "coords": "1484, 83, 1929",
+      "products": "XP Bottles, Fireworks lvl 1, Powdered Snow, Nether bricks, Totems of Undying, Glow Ink Sacs, Nether Quartz",
+      "verified": false
+    },
+    {
+      "name": "Royal Lights",
+      "owner": "QueenWendz",
+      "status": "Open",
+      "coords": "-141, 69, -320",
+      "products": "Torches, copper torches, soul torches, lanterns, copper lanterns, soul lanterns and end rods",
+      "verified": true
+    },
+    {
+      "name": "Salty Siren Iron Co.",
+      "owner": "Killer",
+      "status": "Open",
+      "coords": "5, 66, -108",
+      "products": "Iron related",
+      "verified": false
+    },
+    {
+      "name": "Salty Siren Sea Shop",
+      "owner": "Honey",
+      "status": "Open",
+      "coords": "-22, 67, -91",
+      "products": "Prismarine, Sea Lanterns, Uncooked Cod",
+      "verified": false
+    },
+    {
+      "name": "Sandy Shore, The",
+      "owner": "Dragonsins",
+      "status": "Open",
+      "coords": "-43, 67, -261",
+      "products": "Sand, Sandstone",
+      "verified": false
+    },
+    {
+      "name": "Sapphire's Butterfly Shop",
+      "owner": "Sapphiregem2564",
+      "status": "Open",
+      "coords": "31, 64, -278",
+      "products": "Butterflies",
+      "verified": false
+    },
+    {
+      "name": "Scares of Nether",
+      "owner": "JiyuGirl<3",
+      "status": "Open",
+      "coords": "49, 64, -13",
+      "products": "Nether related",
+      "verified": false
+    },
+    {
+      "name": "ScrappyPuppy's Favorite Things",
+      "owner": "ScrappyPuppy",
+      "status": "Open",
+      "coords": "39, 65, 12",
+      "products": "Raid related, shulker shells, arrows, emeralds, totems, saddles, pillager banners, Ominous bottles",
+      "verified": false
+    },
+    {
+      "name": "Silky Smooth Ore Shop",
+      "owner": "Grimm6996",
+      "status": "Open",
+      "coords": "-204, 69, -247",
+      "products": "Nether quartz, Nether gold. Iron, Copper, Gold, Lapis Lazuli, Redstone, Coal ore blocks.",
+      "verified": true
+    },
+    {
+      "name": "Silverfoxx's Woodville",
+      "owner": "SilverFox",
+      "status": "Open",
+      "coords": "-177, 68, -288",
+      "products": "(ALL) Wood logs, (ALL) leaves, Crimson & Warped stem. Warped netherwart block, Netherwart block, Vines, Weeping vines, Shroomlights, Mangrove roots, Red shrub & Shelf mushrooms.",
+      "verified": true
+    },
+    {
+      "name": "Soggie's Snow & Ice",
+      "owner": "Soggy",
+      "status": "Open",
+      "coords": "-208, 70, -307",
+      "products": "Snow, snowballs, snow blocks, powder snow buckets, ice",
+      "verified": false
+    },
+    {
+      "name": "Stone Spaceship",
+      "owner": "Bubbles",
+      "status": "Open",
+      "coords": "-205, 72, -282",
+      "products": "Tuff, Deepslate, Smooth stone, Cracked stone, Stone, Cobblestone, Andesite, Diorite, Granite, Gravel & Dirt blocks.",
+      "verified": true
+    },
+    {
+      "name": "SunderStone Farms Emporium",
+      "owner": "Robbae03",
+      "status": "Open",
+      "coords": "-25, 68, -249",
+      "products": "Honey related",
+      "verified": false
+    },
+    {
+      "name": "Toad's Tealights",
+      "owner": "trulytoad",
+      "status": "Open",
+      "coords": "0, 66, -75",
+      "products": "Candles",
+      "verified": false
+    },
+    {
+      "name": "Totem Pole, The (in Sky City)",
+      "owner": "Carvington",
+      "status": "Open",
+      "coords": "2943, 210, -3153",
+      "products": "Totems of Undying",
+      "verified": false
+    },
+    {
+      "name": "Unsolicited Elixirs",
+      "owner": "DarkPhoenix",
+      "status": "Open",
+      "coords": "-198, 69, -229",
+      "products": "Poison, Harming, Infestation, Swiftness, Fire Resistance, Invisible, Night Vision, Water Breathing, Healing, Regeneration, Weakness, Strength, Wind Charge, & Slow Falling potions.",
+      "verified": true
+    },
+    {
+      "name": "Woolie Wonka",
+      "owner": "Death_Trooper",
+      "status": "Open",
+      "coords": "-148, 68, -243",
+      "products": "Wool",
+      "verified": false
+    }
+  ]
+}
