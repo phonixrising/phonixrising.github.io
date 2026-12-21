@@ -1,0 +1,47 @@
+name: Sync shop directory and publish website
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */1 * * *'
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install workbook reader
+        run: pip install 'openpyxl==3.1.5'
+      - name: Read current public shop spreadsheet
+        run: |
+          curl --fail --location --retry 3 --max-time 120 'https://drive.usercontent.google.com/download?id=11Folx8XmqoMZ20IWmSaLReTqKif9pGgAYs-PSzm11Hw&export=download&confirm=t' -o "$RUNNER_TEMP/shops.xlsx"
+          python scripts/sync_shops.py "$RUNNER_TEMP/shops.xlsx" shops.json
+      - name: Prepare public website files
+        run: |
+          mkdir -p _site
+          cp index.html hero.png shops.json staff-manager.html _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
